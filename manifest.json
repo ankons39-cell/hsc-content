@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "items": [
+    {
+      "id": "hsc-phy1-dhaka-2025-q",
+      "level": "HSC",
+      "group": "বিজ্ঞান",
+      "subject": "পদার্থবিজ্ঞান",
+      "board": "ঢাকা",
+      "year": 2025,
+      "type": "প্রশ্ন",
+      "title": "পদার্থবিজ্ঞান ১ম পত্র, ঢাকা বোর্ড ২০২৫",
+      "file": "files/hsc/physics/dhaka-2025-q.pdf"
+    }
+  ]
+}
